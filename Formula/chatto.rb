@@ -1,13 +1,13 @@
 class Chatto < Formula
   desc "Real-time chat app CLI and server"
   homepage "https://github.com/chattocorp/chatto"
-  version "0.6.1"
+  version "0.6.2"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
       url "https://github.com/chattocorp/chatto/releases/download/v#{version}/chatto_Darwin_arm64.tar.gz"
-      sha256 "5976627dea7c105fb9925784368b3dbc5f4de61ed4d71bf47a85969e05180982"
+      sha256 "6dc66a0706831797456b1d27410e9aeb86a71f34a8843149dad6ecadc7d8400b"
     end
 
     on_intel do
@@ -18,12 +18,12 @@ class Chatto < Formula
   on_linux do
     on_arm do
       url "https://github.com/chattocorp/chatto/releases/download/v#{version}/chatto_Linux_arm64.tar.gz"
-      sha256 "729c0d8711f9220fa7d0e49d8c75f8ac6c64f479dbe6819c2dd201bb522e11c9"
+      sha256 "aa1b7bed838e0c0ee00ed2a3aede85ff4eca0b315d9f54fee99907963fb4e9d7"
     end
 
     on_intel do
       url "https://github.com/chattocorp/chatto/releases/download/v#{version}/chatto_Linux_x86_64.tar.gz"
-      sha256 "3238b16ed4af95b0daa77a798983f12561dff4fd6e3c70a443d41fa9160d5485"
+      sha256 "6cbbcce1cf473e17c31135acab7687d0d876eef181ad9db6c7a5adafe0ad13fb"
     end
   end
 
